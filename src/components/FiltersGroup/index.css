@@ -2,6 +2,12 @@
   margin-top: 16px;
 }
 
+.sticky-sidebar {
+  position: sticky;
+  top: 80px;
+  align-self: flex-start;
+}
+
 .search-input-container {
   display: flex;
   align-items: center;
@@ -21,21 +27,16 @@
   border: none;
   outline: none;
   flex-grow: 1;
-  padding-left: 16px;
-  padding-top: 6px;
-  padding-bottom: 6px;
-  padding-right: 16px;
+  padding: 6px 16px;
 }
 
 .search-button-container {
   background-color: #475569;
   border: none;
-  outline: none;
   cursor: pointer;
   padding: 10px 20px;
   border-top-right-radius: 8px;
   border-bottom-right-radius: 8px;
-  margin: 0px;
 }
 
 .search-icon {
@@ -55,29 +56,21 @@
 
 .employment-type-heading {
   color: white;
-  font-family: roboto;
   font-weight: 400;
   font-size: 16px;
   padding-bottom: 15px;
 }
 
-.employee-type-list-container {
+.employment-type-list-container {
   list-style-type: none;
-  padding: 0px;
-  margin: 0px;
+  padding: 0;
+  margin: 0;
 }
 
 .employee-item {
   display: flex;
   align-items: center;
-  padding: 0px;
   padding-bottom: 20px;
-}
-
-.check-label {
-  color: white;
-  margin-left: 10px;
-  font-size: 14px;
 }
 
 .salary-range-container {
@@ -94,14 +87,37 @@
 
 .salary-range-list-container {
   list-style-type: none;
-  padding: 0px;
-  margin: 0px;
+  padding: 0;
+  margin: 0;
 }
 
 .salary-item {
   display: flex;
   align-items: center;
-  padding: 0px;
+  padding-bottom: 20px;
+}
+
+.location-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.location-heading {
+  color: white;
+  font-weight: 400;
+  font-size: 16px;
+  padding-bottom: 15px;
+}
+
+.location-list-container {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.location-item {
+  display: flex;
+  align-items: center;
   padding-bottom: 20px;
 }
 
